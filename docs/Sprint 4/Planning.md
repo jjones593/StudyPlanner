@@ -2,7 +2,7 @@
 ## Sprint Goal
 Review, test, and finalize the Study Planner to ensure all goals are met
 
-##Selected Tasks
+## Selected Tasks
 - Review previously implemented tasks
 - Test the functionality of the application
 - Identify and resolve any bugs
