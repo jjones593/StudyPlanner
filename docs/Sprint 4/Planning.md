@@ -1,6 +1,6 @@
 # Sprint 4 Planning
 ## Sprint Goal
-Review, test, and finalize the Study Planner to ensure all goals are met
+Review, test, and finalize the Study Planner to ensure all goals are met.
 
 ## Selected Tasks
 - Review previously implemented tasks
