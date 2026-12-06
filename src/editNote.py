@@ -5,7 +5,7 @@ from pathlib import Path
  
 datafile = Path(__file__).with_name("data.json")
  
- 
+
 def editCustomNote(mainwindow, customnotes_list):
     selection = customnotes_list.curselection()
     if not selection:
