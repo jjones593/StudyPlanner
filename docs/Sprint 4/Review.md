@@ -1,6 +1,6 @@
 # Sprint 4 Review
 
-##Completed Stories
+Completed Stories
 - All stories were completed at the beginning of this sprint
 
 ## Demonstration
