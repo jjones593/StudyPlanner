@@ -7,6 +7,7 @@ from pathlib import Path
 from editEvent import editCalendarEvent
 from deleteEvent import deleteCalendarEvent
 
+##initialize calendar
 def viewCalendar(calendar_tab):
     today = datetime.now()
     selectedmonth = [today.year, today.month]
@@ -37,6 +38,7 @@ def viewCalendar(calendar_tab):
              if event["date"] == selecteddate:
                 calendareventlist.insert(tk.END, event["title"])
 
+           ##buttons for adding, editing, and deleting calendar events 
           addbutton = tk.Button(calendareventwindow, text = "Add", command = lambda: addEvent(calendar_tab, selecteddate, showCalendar))
           addbutton.pack(pady = 5)
           editbutton = tk.Button(calendareventwindow, text = "Edit", command = lambda: editCalendarEvent(calendareventwindow, selecteddate, calendareventlist, showCalendar))
