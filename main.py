@@ -13,7 +13,7 @@ from grades import viewGrades
 from notifications import viewNotifications
 from reminders import viewReminders
 
-##Code for creating our main window with its title and size 
+##Code for creating our main window with its title and dimensions
 mainwindow = tk.Tk()
 mainwindow.title("Study Planner")
 mainwindow.geometry("750x550")
@@ -45,7 +45,7 @@ schoolcourses_heading.pack(pady = 15)
 customnotes_heading = tk.Label(customnotes_tab, text = "notes", font = ("Arial", 12, "bold"))
 customnotes_heading.pack(pady = 15)
 
-##Creating the lists to be able to Display added courses and added notes
+##Creating the lists to be able to display added courses and added notes
 schoolcourses_list = tk.Listbox(schoolcourses_tab, font = ("Arial", 12), selectmode = tk.SINGLE, exportselection = False)
 schoolcourses_list.pack(fill = "both", expand = True, padx = 20, pady = (0,20))
 
