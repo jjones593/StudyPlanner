@@ -124,6 +124,7 @@ def viewGrades(grades_tab):
         saveData(data)
         refreshGrades(grades_list)
 
+    ##configure buttons for necessary functions
     buttons = tk.Frame(grades_tab)
     buttons.pack(pady=10)
     tk.Button(buttons, text="Add", width=10, command=addGrade).pack(side="left", padx=5)
