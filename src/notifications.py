@@ -95,6 +95,7 @@ def viewNotifications(notifications_tab):
         saveData(data)
         refreshNotifications(notifications_list)
 
+    ##configure buttons for delete/clear functions 
     buttons = tk.Frame(notifications_tab)
     buttons.pack(pady=10)
     tk.Button(buttons, text="Delete", width=10, command=deleteSelected).pack(side="left", padx=5)
