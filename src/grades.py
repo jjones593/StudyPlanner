@@ -1,14 +1,16 @@
-ort tkinter as tk
+import tkinter as tk
 from tkinter import ttk, messagebox
 import json
 from pathlib import Path
 
 datafile = Path(__file__).with_name("data.json")
 
+##load data file
 def loadData():
     with open(datafile, "r") as file:
         return json.load(file)
 
+##save data file
 def saveData(data):
     with open(datafile, "w") as file:
         json.dump(data, file)
